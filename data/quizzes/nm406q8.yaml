@@ -2,6 +2,371 @@ title: "Quiz 8 – Sustainable Finance NM406"
 subtitle: "Dr. Reiner Martin · THM Gießen · Wintersemester 2026/27"
 
 questions:
+
+  - text: Wofür steht DGNB?
+    multi: false
+    options:
+      - text: Deutsche Gesellschaft für Nachhaltiges Bauen
+        correct: true
+      - text: Deutsche Gesellschaft für Nachhaltige Bewertung
+        correct: false
+      - text: Deutsches Gütezeichen Nachhaltiges Bauen
+        correct: false
+      - text: Deutsche Gemeinschaft für Nachhaltige Bauvorhaben
+        correct: false
+
+  - text: Auf welche Gebäudetypen ist die DGNB-Zertifizierung anwendbar?
+    multi: true
+    options:
+      - text: Neubauten
+        correct: true
+      - text: Bestandsgebäude
+        correct: true
+      - text: Sanierungen
+        correct: true
+      - text: Ausschließlich öffentliche Gebäude
+        correct: false
+
+  - text: Welchen Gesamterfüllungsgrad erfordert die DGNB-Auszeichnung 'Gold'?
+    multi: false
+    options:
+      - text: Ab 50 %
+        correct: false
+      - text: Ab 65 %
+        correct: true
+      - text: Ab 80 %
+        correct: false
+      - text: Ab 35 %
+        correct: false
+
+  - text:
+      Welchen Mindesterfüllungsgrad in den ergebnisrelevanten Themenfeldern erfordert
+      DGNB Platin?
+    multi: false
+    options:
+      - text: 50 %
+        correct: false
+      - text: 80 %
+        correct: false
+      - text: 65 %
+        correct: true
+      - text: 35 %
+        correct: false
+
+  - text: Wie viele Themenfelder umfasst das DGNB-Bewertungssystem maximal?
+    multi: false
+    options:
+      - text: Vier
+        correct: false
+      - text: Fünf
+        correct: false
+      - text: Sechs
+        correct: true
+      - text: Sieben
+        correct: false
+
+  - text: Welche drei Hauptqualitätsbereiche werden im DGNB-System mit je 25 % gewichtet?
+    multi: true
+    options:
+      - text: Ökologische Qualität
+        correct: true
+      - text: Ökonomische Qualität
+        correct: true
+      - text: Soziokulturelle und funktionale Qualität
+        correct: true
+      - text: Standortqualität
+        correct: false
+
+  - text: Mit welchem Gewicht geht die Standortqualität in das DGNB-Gesamturteil ein?
+    multi: false
+    options:
+      - text: 10 %
+        correct: false
+      - text: 25 %
+        correct: false
+      - text: 5 %
+        correct: true
+      - text: 15 %
+        correct: false
+
+  - text: Auf welcher Grundlage erstellt das World Economic Forum (WEF) seinen Global Risks Report?
+    multi: false
+    options:
+      - text: Ausschließlich auf Basis von Klimamodellen.
+        correct: false
+      - text:
+          Auf einer Umfrage von ca. 900 führenden Persönlichkeiten aus Wissenschaft,
+          Wirtschaft und Politik sowie Erkenntnissen von über 100 Spezialisten.
+        correct: true
+      - text: Auf Basis von Versicherungsschadendaten.
+        correct: false
+      - text: Auf politischen Beschlüssen der G20-Staaten.
+        correct: false
+
+  - text:
+      Welches Risiko steht laut WEF Global Risks Report im 10-Jahres-Horizont an
+      erster Stelle?
+    multi: false
+    options:
+      - text: Misinformation and disinformation
+        correct: false
+      - text: State-based armed conflict
+        correct: false
+      - text: Extreme weather events
+        correct: true
+      - text: Cyber espionage and warfare
+        correct: false
+
+  - text: Wie definiert das IPCC Tipping Points?
+    multi: false
+    options:
+      - text: Graduelle, lineare Veränderungen im Klimasystem.
+        correct: false
+      - text:
+          Kritische Schwellenwerte in einem System, deren Überschreiten zu signifikanten,
+          häufig irreversiblen Veränderungen führt.
+        correct: true
+      - text: Extremwetterereignisse, die in kurzen Zeiträumen auftreten.
+        correct: false
+      - text: Politische Entscheidungspunkte im Klimaschutz.
+        correct: false
+
+  - text: Welche der folgenden zählt zu den globalen Tipping Points des Klimasystems?
+    multi: true
+    options:
+      - text: Kollaps des Grönländischen Eisschilds
+        correct: true
+      - text: Kollaps des Amazonas-Regenwaldes
+        correct: true
+      - text: Kollaps des Internets
+        correct: false
+      - text: Kollaps des Atlantischen Umwälzstroms (AMOC)
+        correct: true
+
+  - text: Was beschreibt die 'Inside-Out'-Perspektive im Klimarisikomanagement?
+    multi: false
+    options:
+      - text: Reduktion der Klimarisiken auf das Portfolio durch externe Ereignisse.
+        correct: false
+      - text: Den Beitrag eines Portfolios zum Klimawandel reduzieren ('Doing good').
+        correct: true
+      - text: Analyse externer Klimarisiken auf Portfolioebene.
+        correct: false
+      - text: Maximierung der Rendite durch ESG-Integration.
+        correct: false
+
+  - text: Was beschreibt die 'Outside-In'-Perspektive im Klimarisikomanagement?
+    multi: false
+    options:
+      - text: Den CO₂-Fußabdruck des Portfolios reduzieren.
+        correct: false
+      - text: Klimarisiken auf das Portfolio durch den Klimawandel managen ('Doing well').
+        correct: true
+      - text: Nachhaltigkeitsziele im Unternehmen verankern.
+        correct: false
+      - text: Die Außenkommunikation zu Klimarisiken gestalten.
+        correct: false
+
+  - text: Welche zwei Hauptkategorien von Klimarisiken werden unterschieden?
+    multi: true
+    options:
+      - text: Physische Risiken des Klimawandels
+        correct: true
+      - text: Transitorische Risiken (Übergangsrisiken)
+        correct: true
+      - text: Kognitive Risiken
+        correct: false
+      - text: Digitale Risiken
+        correct: false
+
+  - text: Was sind akute physische Klimarisiken?
+    multi: false
+    options:
+      - text: Langfristige Veränderungen wie der Meeresspiegelanstieg.
+        correct: false
+      - text:
+          Einzelne Extremwetterereignisse und deren Folgen (z. B. Sturm, Starkregen,
+          Trockenheit).
+        correct: true
+      - text: Politische Maßnahmen zur CO₂-Reduktion.
+        correct: false
+      - text: Reputationsschäden durch Klimaberichterstattung.
+        correct: false
+
+  - text: Was sind chronische physische Klimarisiken?
+    multi: false
+    options:
+      - text: Plötzliche Extremwetterereignisse wie Überschwemmungen.
+        correct: false
+      - text: Risiken durch CO₂-Bepreisungsmechanismen.
+        correct: false
+      - text:
+          Langfristige Veränderungen klimatischer Bedingungen wie Meeresspiegelanstieg
+          oder veränderte Meeresströmungen.
+        correct: true
+      - text: Risiken durch gesellschaftliche Stigmatisierung von Unternehmen.
+        correct: false
+
+  - text: In welche vier Gruppen lassen sich transitorische Risiken einteilen?
+    multi: true
+    options:
+      - text: Klimabedingte Technologierisiken
+        correct: true
+      - text: Klimabedingte Markt(preis)risiken
+        correct: true
+      - text: Klimabedingte regulatorische Risiken
+        correct: true
+      - text: Klimabedingte Reputationsrisiken
+        correct: true
+
+  - text: Was sind 'Stranded Assets' im Kontext transitorischer Klimarisiken?
+    multi: false
+    options:
+      - text: Vermögenswerte, die durch Überschwemmungen physisch beschädigt wurden.
+        correct: false
+      - text:
+          Investitionen, die vorzeitig ausgetauscht werden müssen oder in einer emissionsärmeren
+          Wirtschaft keinen Nutzen haben.
+        correct: true
+      - text: Anleihen, die vor Fälligkeit zurückgezahlt werden.
+        correct: false
+      - text: Immobilien in küstennahen Risikogebieten.
+        correct: false
+
+  - text: Welches Beispiel illustriert klimabedingte Marktpreisrisiken?
+    multi: true
+    options:
+      - text: Verschiebung der Nachfrage zu emissionsärmeren Technologien und deren Verteuerung.
+        correct: true
+      - text: Steigende oder volatile Rohstoffkosten.
+        correct: true
+      - text: Erhöhte CO₂-Bepreisung durch Regulierung.
+        correct: false
+      - text: Unsicherheiten bei Marktpreisentwicklungen für nicht-emissionsarme Produkte.
+        correct: true
+
+  - text:
+      Um wie viel Prozent könnten physische Klimarisiken das globale BIP bis 2050
+      laut ESMA verringern?
+    multi: false
+    options:
+      - text: 1 % bis 5 %
+        correct: false
+      - text: 4 % bis 18 %
+        correct: true
+      - text: 10 % bis 25 %
+        correct: false
+      - text: 2 % bis 8 %
+        correct: false
+
+  - text:
+      Welche drei Hauptkomponenten sind zur Einschätzung physischer Klimarisiken
+      notwendig?
+    multi: true
+    options:
+      - text:
+          Informationen zur finanziellen Abhängigkeit von Investitionen zu physischen
+          Vermögenswerten.
+        correct: true
+      - text: Geographische Informationen zu physischen Vermögenswerten und Lieferanten.
+        correct: true
+      - text: Informationen zu den Treibern des physischen Risikos dieser Vermögenswerte.
+        correct: true
+      - text: Angaben zur politischen Stabilität der Investitionsländer.
+        correct: false
+
+  - text: Welche regionalen Verwundbarkeiten hebt die ESMA-Studie hervor?
+    multi: true
+    options:
+      - text: Fonds in Nordeuropa → Überschwemmungsrisiken.
+        correct: true
+      - text: Fonds in Südeuropa → Ungleichgewichte in der Wasserversorgung.
+        correct: true
+      - text: Fonds in Osteuropa → erhöhte Sturmrisiken.
+        correct: false
+      - text: Fonds in Westeuropa → gestiegene Waldbrandrisiken.
+        correct: false
+
+  - text: Wie wirkt sich der Klimawandel auf Versicherungen aus?
+    multi: true
+    options:
+      - text: Er verändert Schadenhäufigkeit und Schadenhöhe.
+        correct: true
+      - text: Er hat direkte Auswirkungen auf Versicherungsprämien.
+        correct: true
+      - text: Er führt automatisch zur Insolvenz aller Versicherungen.
+        correct: false
+      - text: Er erhöht Rückversicherungskosten.
+        correct: true
+
+  - text: Für welche Versicherungssparten sind physische Klimarisiken besonders relevant?
+    multi: false
+    options:
+      - text: Lebensversicherungen
+        correct: false
+      - text: Sach- und Gebäudeversicherung
+        correct: true
+      - text: Rechtsschutzversicherungen
+        correct: false
+      - text: Reiseversicherungen
+        correct: false
+
+  # - text:
+  #     Wie hoch waren die globalen Gesamtschäden durch Naturkatastrophen im Jahr
+  #     2024 laut Munich Re?
+  #   multi: false
+  #   options:
+  #     - text: US$ 150 Mrd.
+  #       correct: false
+  #     - text: US$ 240 Mrd.
+  #       correct: false
+  #     - text: US$ 320 Mrd.
+  #       correct: true
+  #     - text: US$ 420 Mrd.
+  #       correct: false
+
+  - text: Welche indirekten Auswirkungen haben transitorische Klimarisiken auf Versicherungen?
+    multi: true
+    options:
+      - text:
+          Technologiewandel (z. B. Elektromobilität) führt zu neuen Schadenarten wie
+          Batteriebränden.
+        correct: true
+      - text: Zunahme von Klimaklagen erhöht Haftpflichtschäden.
+        correct: true
+      - text: CO₂-Preise senken Produktionskosten und damit Schadenvolumen.
+        correct: false
+      - text: Abwertung emissionsintensiver Assets belastet Kapitalanlagen der Versicherer.
+        correct: true
+
+  - text: Was ist 'Rückversicherung' im Kontext von Klimarisiken?
+    multi: false
+    options:
+      - text: Eine staatliche Absicherung für Versicherungsunternehmen.
+        correct: false
+      - text:
+          Die Versicherung der Versicherung -- Versicherungsunternehmen versichern
+          selbst einen Teil ihrer Risiken weiter.
+        correct: true
+      - text: Eine Rückzahlungsgarantie für Versicherungsprämien.
+        correct: false
+      - text: Ein Fonds zur Rücklagenbildung für Extremereignisse.
+        correct: false
+
+  - text:
+      Warum stellen Klimarisiken eine besondere Herausforderung für die Versicherungskalkulation
+      dar?
+    multi: false
+    options:
+      - text: Weil Klimarisiken vollständig durch bestehende Modelle abgedeckt sind.
+        correct: false
+      - text: Weil zunehmende Extremereignisse die Risikostreuung und Kalkulation erschweren.
+        correct: true
+      - text: Weil Klimarisiken nur kurzfristiger Natur sind.
+        correct: false
+      - text: Weil Klimarisiken ausschließlich physischer Natur sind.
+        correct: false
+
   - text: "Von welchen Organisationen wurde das GHG Protocol gemeinsam entwickelt?"
     multi: false
     options:
