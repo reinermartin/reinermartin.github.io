@@ -327,6 +327,52 @@ questions:
       - text: Angaben zur politischen Stabilität der Investitionsländer.
         correct: false
 
+
+  - text: "Mit welchem Schritt beginnt die Klimarisikoanalyse nach dem Ansatz des Umweltbundesamtes?"
+    multi: false
+    options:
+      - text: "Bestimmung der relevanten Klimagefahren"
+        correct: false
+      - text: "Bewertung der physischen Klimarisiken"
+        correct: false
+      - text: "Auswahl operativer Anpassungsmaßnahmen"
+        correct: false
+      - text: "Festlegung der Untersuchungsobjekte"
+        correct: true
+  - text: "Über welche Bereiche wird das Klimarisikomanagement in die Unternehmensorganisation integriert?"
+    multi: true
+    options:
+      - text: "Governance"
+        correct: true
+      - text: "Strategisches Management"
+        correct: true
+      - text: "Überwachung und Risikomanagement"
+        correct: true
+      - text: "Externe Kommunikation mit Investoren"
+        correct: false
+  - text: "Wozu dienen operative Klimaanpassungsmaßnahmen im Management physischer Klimarisiken?"
+    multi: false
+    options:
+      - text: "Zur technischen und organisatorischen Risikominderung"
+        correct: true
+      - text: "Zur Berichterstattung über Klimarisiken an Investoren"
+        correct: false
+      - text: "Zur Kompensation der Treibhausgasemissionen im Betrieb"
+        correct: false
+      - text: "Zur Festlegung des Zeithorizonts der Klimarisikoanalyse"
+        correct: false
+  - text: "Welche Aussagen zur Klimarisikoanalyse für physische Risiken treffen zu?"
+    multi: true
+    options:
+      - text: "Sie ersetzt die regelmäßige Überwachung der Klimarisiken."
+        correct: false
+      - text: "Sie ist eine Grundlage für operative Anpassungsmaßnahmen."
+        correct: true
+      - text: "Sie bewertet Risiken, bevor Klimagefahren bestimmt werden."
+        correct: false
+      - text: "Sie liefert Informationen für das strategische Management."
+        correct: true
+
   - text: Welche regionalen Verwundbarkeiten hebt die ESMA-Studie hervor?
     multi: true
     options:
