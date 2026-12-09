@@ -15,17 +15,17 @@ questions:
       - text: Deutsche Gemeinschaft für Nachhaltige Bauvorhaben
         correct: false
 
-  - text: Auf welche Gebäudetypen ist die DGNB-Zertifizierung anwendbar?
-    multi: true
-    options:
-      - text: Neubauten
-        correct: true
-      - text: Bestandsgebäude
-        correct: true
-      - text: Sanierungen
-        correct: true
-      - text: Ausschließlich öffentliche Gebäude
-        correct: false
+  # - text: Auf welche Gebäudetypen ist die DGNB-Zertifizierung anwendbar?
+  #   multi: true
+  #   options:
+  #     - text: Neubauten
+  #       correct: true
+  #     - text: Bestandsgebäude
+  #       correct: true
+  #     - text: Sanierungen
+  #       correct: true
+  #     - text: Ausschließlich öffentliche Gebäude
+  #       correct: false
 
   - text: Welchen Gesamterfüllungsgrad erfordert die DGNB-Auszeichnung 'Gold'?
     multi: false
@@ -65,7 +65,7 @@ questions:
       - text: Sieben
         correct: false
 
-  - text: Welche drei Hauptqualitätsbereiche werden im DGNB-System mit je 25 % gewichtet?
+  - text: Welche drei Hauptqualitätsbereiche werden im DGNB-System für Neubauten mit je 25 % gewichtet?
     multi: true
     options:
       - text: Ökologische Qualität
@@ -77,7 +77,7 @@ questions:
       - text: Standortqualität
         correct: false
 
-  - text: Mit welchem Gewicht geht die Standortqualität in das DGNB-Gesamturteil ein?
+  - text: Mit welchem Gewicht geht die Standortqualität bei Neubauten in das DGNB-Gesamturteil ein?
     multi: false
     options:
       - text: 10 %
@@ -88,6 +88,58 @@ questions:
         correct: true
       - text: 15 %
         correct: false
+
+
+  - text: "Welche akustische Anforderung steht in Seminarräumen – anders als in Großraumbüros – im Vordergrund?"
+    multi: false
+    options:
+      - text: "Abschirmung einzelner Arbeitsplätze voneinander"
+        correct: false
+      - text: "Maskierung von Gesprächen durch Hintergrundrauschen"
+        correct: false
+      - text: "Geeignete Nachhallzeit und Sprachverständlichkeit"
+        correct: true
+      - text: "Möglichst lange Nachhallzeit zur Stimmverstärkung"
+        correct: false
+  - text: "Wie adressiert das DGNB-Nutzungsprofil „Neubau Bildungsbauten“ die Raumluftqualität?"
+    multi: true
+    options:
+      - text: "Durch Nachweise zur Stoßlüftung oder mechanischen Lüftung"
+        correct: true
+      - text: "Durch ein Verbot der Fensterlüftung in Seminarräumen"
+        correct: false
+      - text: "Durch Kompensation der CO₂-Raumluftwerte über Zertifikate"
+        correct: false
+      - text: "Durch Raumluftmessungen nach Fertigstellung des Gebäudes"
+        correct: true
+  - text: "Warum ist der sommerliche Wärmeschutz bei Bildungsbauten besonders relevant?"
+    multi: false
+    options:
+      - text: "Blendfreies Tageslicht erfordert unverschattete Fassaden."
+        correct: false
+      - text: "Hohe Personendichten verursachen große interne Wärmelasten."
+        correct: true
+      - text: "Nichttragende Trennwände erhöhen den Wärmeeintrag von außen."
+        correct: false
+      - text: "Die DGNB schreibt eine aktive Kühlung aller Seminarräume vor."
+        correct: false
+  - text: "Welche baulichen Merkmale fördern die Umnutzungsfähigkeit eines Bildungsbaus?"
+    multi: true
+    options:
+      - text: "Tragende Wände zwischen den Seminarräumen"
+        correct: false
+      - text: "Ausreichende Deckenhöhe in den Geschossen"
+        correct: true
+      - text: "Flexibel nutzbare Installationszonen"
+        correct: true
+      - text: "Nichttragende Trennwände zwischen Räumen"
+        correct: true
+
+
+
+
+
+
 
   - text: Auf welcher Grundlage erstellt das World Economic Forum (WEF) seinen Global Risks Report?
     multi: false
@@ -285,385 +337,4 @@ questions:
       - text: Fonds in Osteuropa → erhöhte Sturmrisiken.
         correct: false
       - text: Fonds in Westeuropa → gestiegene Waldbrandrisiken.
-        correct: false
-
-  - text: Wie wirkt sich der Klimawandel auf Versicherungen aus?
-    multi: true
-    options:
-      - text: Er verändert Schadenhäufigkeit und Schadenhöhe.
-        correct: true
-      - text: Er hat direkte Auswirkungen auf Versicherungsprämien.
-        correct: true
-      - text: Er führt automatisch zur Insolvenz aller Versicherungen.
-        correct: false
-      - text: Er erhöht Rückversicherungskosten.
-        correct: true
-
-  - text: Für welche Versicherungssparten sind physische Klimarisiken besonders relevant?
-    multi: false
-    options:
-      - text: Lebensversicherungen
-        correct: false
-      - text: Sach- und Gebäudeversicherung
-        correct: true
-      - text: Rechtsschutzversicherungen
-        correct: false
-      - text: Reiseversicherungen
-        correct: false
-
-  # - text:
-  #     Wie hoch waren die globalen Gesamtschäden durch Naturkatastrophen im Jahr
-  #     2024 laut Munich Re?
-  #   multi: false
-  #   options:
-  #     - text: US$ 150 Mrd.
-  #       correct: false
-  #     - text: US$ 240 Mrd.
-  #       correct: false
-  #     - text: US$ 320 Mrd.
-  #       correct: true
-  #     - text: US$ 420 Mrd.
-  #       correct: false
-
-  - text: Welche indirekten Auswirkungen haben transitorische Klimarisiken auf Versicherungen?
-    multi: true
-    options:
-      - text:
-          Technologiewandel (z. B. Elektromobilität) führt zu neuen Schadenarten wie
-          Batteriebränden.
-        correct: true
-      - text: Zunahme von Klimaklagen erhöht Haftpflichtschäden.
-        correct: true
-      - text: CO₂-Preise senken Produktionskosten und damit Schadenvolumen.
-        correct: false
-      - text: Abwertung emissionsintensiver Assets belastet Kapitalanlagen der Versicherer.
-        correct: true
-
-  - text: Was ist 'Rückversicherung' im Kontext von Klimarisiken?
-    multi: false
-    options:
-      - text: Eine staatliche Absicherung für Versicherungsunternehmen.
-        correct: false
-      - text:
-          Die Versicherung der Versicherung -- Versicherungsunternehmen versichern
-          selbst einen Teil ihrer Risiken weiter.
-        correct: true
-      - text: Eine Rückzahlungsgarantie für Versicherungsprämien.
-        correct: false
-      - text: Ein Fonds zur Rücklagenbildung für Extremereignisse.
-        correct: false
-
-  - text:
-      Warum stellen Klimarisiken eine besondere Herausforderung für die Versicherungskalkulation
-      dar?
-    multi: false
-    options:
-      - text: Weil Klimarisiken vollständig durch bestehende Modelle abgedeckt sind.
-        correct: false
-      - text: Weil zunehmende Extremereignisse die Risikostreuung und Kalkulation erschweren.
-        correct: true
-      - text: Weil Klimarisiken nur kurzfristiger Natur sind.
-        correct: false
-      - text: Weil Klimarisiken ausschließlich physischer Natur sind.
-        correct: false
-
-  - text: "Von welchen Organisationen wurde das GHG Protocol gemeinsam entwickelt?"
-    multi: false
-    options:
-      - text: "UNEP und OECD"
-        correct: false
-      - text: "World Resources Institute (WRI) und World Business Council for Sustainable Development (WBCSD)"
-        correct: true
-      - text: "EU-Kommission und Weltbank"
-        correct: false
-      - text: "IPCC und ISO"
-        correct: false
-
-  - text: "Wann wurde die erste Version des GHG Protocol Unternehmensstandards veröffentlicht?"
-    multi: false
-    options:
-      - text: "1997"
-        correct: false
-      - text: "2005"
-        correct: false
-      - text: "2001"
-        correct: true
-      - text: "2010"
-        correct: false
-
-  - text: "Welche der folgenden Aussagen zu Scope 1 ist korrekt?"
-    multi: false
-    options:
-      - text: "Scope 1 umfasst Emissionen aus eingekauften Rohstoffen."
-        correct: false
-      - text: "Scope 1 umfasst Emissionen aus der Erzeugung extern bezogenen Stroms."
-        correct: false
-      - text: "Scope 1 umfasst alle direkt im Unternehmen entstehenden Emissionen."
-        correct: true
-      - text: "Scope 1 umfasst Emissionen aus Geschäftsreisen von Mitarbeitenden."
-        correct: false
-
-  - text: "Welche Emissionsquellen fallen unter Scope 1?"
-    multi: true
-    options:
-      - text: "Verbrennung fossiler Brennstoffe in eigenen Heizungsanlagen"
-        correct: true
-      - text: "Bezug von Fernwärme"
-        correct: false
-      - text: "Firmeneigene Fahrzeuge"
-        correct: true
-      - text: "Produktionsprozesse im eigenen Betrieb"
-        correct: true
-
-  - text: "Was beschreibt Scope 2 gemäß GHG Protocol?"
-    multi: false
-    options:
-      - text: "Direkte Emissionen aus eigenen Produktionsanlagen"
-        correct: false
-      - text: "Emissionen aus der Nutzung und Entsorgung verkaufter Produkte"
-        correct: false
-      - text: "Emissionen aus der Erzeugung extern bezogener Energie wie Strom, Fernwärme oder Dampf"
-        correct: true
-      - text: "Emissionen entlang der gesamten Lieferkette"
-        correct: false
-
-  - text: "Welche der folgenden Emissionsquellen gehören zu Scope 3?"
-    multi: true
-    options:
-      - text: "Eingekaufte Rohstoffe"
-        correct: true
-      - text: "Geschäftsreisen"
-        correct: true
-      - text: "Stationäre Verbrennung in eigenen Anlagen"
-        correct: false
-      - text: "Nutzung und Entsorgung der verkauften Produkte"
-        correct: true
-
-
-  - text: "Welche Treibhausgase werden im GHG Protocol erfasst?"
-    multi: true
-    options:
-      - text: "CO₂"
-        correct: true
-      - text: "CH₄"
-        correct: true
-      - text: "N₂O"
-        correct: true
-      - text: "SF₆"
-        correct: true
-
-  - text: "Was sind Scope 3 Upstream-Aktivitäten laut GHG Protocol?"
-    multi: true
-    options:
-      - text: "Eingekaufte Waren und Dienstleistungen (3.1)"
-        correct: true
-      - text: "Upstream-Transport und -Distribution (3.4)"
-        correct: true
-      - text: "Nutzung verkaufter Produkte (3.11)"
-        correct: false
-      - text: "Upstream-Leasinggüter (3.8)"
-        correct: true
-
-  - text: "Welche der folgenden Aussagen zu ESG-Ratings ist korrekt?"
-    multi: false
-    options:
-      - text: "ESG-Ratings richten sich primär an die allgemeine Öffentlichkeit."
-        correct: false
-      - text: "ESG-Ratings bewerten ausschließlich Umweltaspekte von Unternehmen."
-        correct: false
-      - text: "ESG-Ratings richten sich fast ausschließlich an Investoren."
-        correct: true
-      - text: "ESG-Ratings und ESG-Reportings werden von denselben Stakeholdergruppen genutzt."
-        correct: false
-
-  - text: "Welche Objekte können durch ESG-Ratings bewertet werden?"
-    multi: true
-    options:
-      - text: "Börsennotierte Unternehmen"
-        correct: true
-      - text: "Staaten und Regierungen"
-        correct: true
-      - text: "Fonds"
-        correct: true
-      - text: "Einzelpersonen"
-        correct: false
-
-  - text: "Was unterscheidet die doppelte Wesentlichkeitsperspektive von der Einzelerheblichkeitsperspektive bei ESG-Ratings?"
-    multi: false
-    options:
-      - text: "Die doppelte Perspektive bewertet nur Risiken, die Einzelperspektive bewertet nur Auswirkungen."
-        correct: false
-      - text: "Die doppelte Perspektive bewertet sowohl Risiken als auch Auswirkungen, die Einzelperspektive nur eines davon."
-        correct: true
-      - text: "Die doppelte Perspektive berücksichtigt zwei Ratingagenturen gleichzeitig."
-        correct: false
-      - text: "Es handelt sich dabei um zwei verschiedene Ratingskalen."
-        correct: false
-
-  - text: "Wer entwickelt und vertreibt ESG-Ratings hauptsächlich?"
-    multi: false
-    options:
-      - text: "Staatliche Aufsichtsbehörden wie ESMA"
-        correct: false
-      - text: "Spezialisierte Anbieter; einige Finanzinstitute entwickeln jedoch auch eigene Ratings"
-        correct: true
-      - text: "Ausschließlich große Kreditratingagenturen wie Moody's und S&P"
-        correct: false
-      - text: "Ausschließlich Finanzinstitute für den Eigenbedarf"
-        correct: false
-
-  - text: "Welche Scoring-Skala verwendet MSCI ESG?"
-    multi: false
-    options:
-      - text: "Numerischer Score von 0–100"
-        correct: false
-      - text: "Von AAA (Leader) bis CCC (Laggard)"
-        correct: true
-      - text: "Von Negligible bis Severe Risk"
-        correct: false
-      - text: "Relative Scores je Themenfeld"
-        correct: false
-
-  - text: "Welche Aussagen zum S&P Global ESG-Rating sind korrekt?"
-    multi: true
-    options:
-      - text: "Es ist stark verknüpft mit Kredit- und Länderrisikoanalysen."
-        correct: true
-      - text: "Die Methodik basiert auf dem Corporate Sustainability Assessment."
-        correct: true
-      - text: "Der Score wird absolut berechnet, ohne Branchenbezug."
-        correct: false
-      - text: "Der Score reicht von 0 bis 100, relativ zur Branche."
-        correct: true
-
-  - text: "Was ist das methodische Merkmal des Sustainalytics ESG-Ratings?"
-    multi: false
-    options:
-      - text: "Fokus auf Offenlegung und Vergleichbarkeit"
-        correct: false
-      - text: "Normenbasierter Ansatz (UN Global Compact, OECD, ILO)"
-        correct: false
-      - text: "Messung von ESG-Risiken als unmanaged risk; Kombination aus Exposition und Risikomanagement"
-        correct: true
-      - text: "Corporate Sustainability Assessment mit Fragebögen"
-        correct: false
-
-  - text: "Wann tritt die EU ESG-Rating-Verordnung in Kraft?"
-    multi: false
-    options:
-      - text: "Anfang 2025"
-        correct: false
-      - text: "Ab Mitte 2026"
-        correct: true
-      - text: "Bereits seit November 2024"
-        correct: false
-      - text: "Ab 2028"
-        correct: false
-
-  - text: "Welche Kernaspekte umfasst die EU ESG-Rating-Verordnung?"
-    multi: true
-    options:
-      - text: "Zulassungspflicht bei ESMA"
-        correct: true
-      - text: "Transparenzanforderungen zu Methoden und Modellen"
-        correct: true
-      - text: "Verpflichtung zur Verwendung des GHG Protocol"
-        correct: false
-      - text: "Vermeidung von Interessenskonflikten"
-        correct: true
-
-  - text: "Welche Behörde ist für die Zulassung von ESG-Ratinganbietern zuständig?"
-    multi: false
-    options:
-    - text: "Die Europäische Zentralbank (EZB)"
-      correct: false
-    - text: "Die Europäische Bankenaufsichtsbehörde (EBA)"
-      correct: false
-    - text: "Die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA)"
-      correct: true
-    - text: "Die Europäische Kommission"
-      correct: false
-
-  - text: "Was schreibt die EU ESG-Rating-Verordnung bezüglich der Interessenskonflikt-Vermeidung vor?"
-    multi: false
-    options:
-      - text: "Ratingagenturen dürfen keine internationalen Kunden bedienen."
-        correct: false
-      - text: "ESG-Rating-Tätigkeiten müssen von Tätigkeiten wie Prüfung und Beratung getrennt werden."
-        correct: true
-      - text: "Ratingagenturen dürfen keine eigenen Daten verwenden."
-        correct: false
-      - text: "Ratings müssen von mindestens zwei unabhängigen Analysten erstellt werden."
-        correct: false
-
-  - text: "Was fordert die EU ESG-Rating-Verordnung hinsichtlich der Ratingstruktur?"
-    multi: false
-    options:
-      - text: "Alle Anbieter müssen eine einheitliche Skala verwenden."
-        correct: false
-      - text: "Anbieter sollen getrennte E-, S- und G-Ratings abgeben."
-        correct: true
-      - text: "Ratings müssen jährlich aktualisiert werden."
-        correct: false
-      - text: "Nur börsennotierte Unternehmen dürfen bewertet werden."
-        correct: false
-
-  - text: "Was zeigt der Report 'Rate the Raters 2023' zum Vertrauen in ESG-Ratings?"
-    multi: false
-    options:
-      - text: "Investoren und Unternehmen vertrauen ESG-Ratings vollständig."
-        correct: false
-      - text: "ESG-Ratings werden trotz steigender Nutzung mit nur mäßigem Vertrauen in Genauigkeit und Nutzen bewertet."
-        correct: true
-      - text: "Das Vertrauen in ESG-Ratings ist in den letzten Jahren deutlich gestiegen."
-        correct: false
-      - text: "Unternehmen vertrauen ESG-Ratings mehr als Investoren."
-        correct: false
-
-  - text: "In welcher Fachzeitschrift wurde die Studie 'Aggregate Confusion: The Divergence of ESG Ratings' veröffentlicht?"
-    multi: false
-    options:
-      - text: "Journal of Finance"
-        correct: false
-      - text: "Financial Analysts Journal"
-        correct: false
-      - text: "Review of Finance"
-        correct: true
-      - text: "Journal of Financial Economics"
-        correct: false
-
-  - text: "In welche drei Komponenten zerlegt die Studie von Berg et al. 'Aggregate Confusion: The Divergence of ESG Ratings' die Unterschiede zwischen ESG-Ratings?"
-    multi: true
-    options:
-      - text: "Betrachtungsumfang (Scope)"
-        correct: true
-      - text: "Messung (Measurement)"
-        correct: true
-      - text: "Gewichtung (Weight)"
-        correct: true
-      - text: "Datenverfügbarkeit"
-        correct: false
-
-  - text: "Welche Komponente trägt laut der Studie von Berg et al. am stärksten zur Divergenz von ESG-Ratings bei?"
-    multi: false
-    options:
-      - text: "Gewichtung"
-        correct: false
-      - text: "Betrachtungsumfang"
-        correct: false
-      - text: "Messung"
-        correct: true
-      - text: "Alle drei Komponenten tragen gleich bei."
-        correct: false
-
-  - text: "Was gilt für ESG-Ratinganbieter aus Drittländern gemäß der EU ESG-Rating-Verordnung?"
-    multi: false
-    options:
-      - text: "Sie sind grundsätzlich vom EU-Markt ausgeschlossen."
-        correct: false
-      - text: "Sie können unter bestimmten Voraussetzungen in der EU tätig werden."
-        correct: true
-      - text: "Sie müssen eine Niederlassung in der EU gründen."
-        correct: false
-      - text: "Für sie gelten keine besonderen Regeln."
         correct: false
