@@ -339,6 +339,7 @@ questions:
         correct: false
       - text: "Festlegung der Untersuchungsobjekte"
         correct: true
+
   - text: "Über welche Bereiche wird das Klimarisikomanagement in die Unternehmensorganisation integriert?"
     multi: true
     options:
@@ -350,6 +351,7 @@ questions:
         correct: true
       - text: "Externe Kommunikation mit Investoren"
         correct: false
+
   - text: "Wozu dienen operative Klimaanpassungsmaßnahmen im Management physischer Klimarisiken?"
     multi: false
     options:
@@ -361,6 +363,7 @@ questions:
         correct: false
       - text: "Zur Festlegung des Zeithorizonts der Klimarisikoanalyse"
         correct: false
+
   - text: "Welche Aussagen zur Klimarisikoanalyse für physische Risiken treffen zu?"
     multi: true
     options:
